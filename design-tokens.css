@@ -1,0 +1,95 @@
+/*
+ * ============================================================
+ * APRISITY DIGITAL — DESIGN SYSTEM TOKENS
+ * File: assets/design-tokens.css
+ * Purpose: All CSS custom properties / design system variables
+ *          Extracted for reference during evaluation / handoff
+ * ============================================================
+ */
+
+:root {
+  /* ── COLOR PALETTE ── */
+
+  /* Backgrounds — darkest to lightest */
+  --obsidian:      #06060A;   /* Page background */
+  --ink:           #0C0C14;   /* Section alt bg */
+  --ink-2:         #111120;   /* Card background */
+  --ink-3:         #16162A;   /* Elevated card */
+  --ink-4:         #1C1C30;   /* Hover / active */
+
+  /* Brand / Accent */
+  --turmeric:      #E8A020;   /* Primary CTA, highlights */
+  --turmeric-lt:   #F2BA50;   /* Gradient end, hover */
+  --turmeric-dk:   #B87A10;   /* Pressed state */
+  --turmeric-gl:   rgba(232,160,32,.10); /* Subtle bg tint */
+
+  /* Text */
+  --ivory:         #F5F0E8;   /* Primary text */
+  --ivory-dim:     rgba(245,240,232,.55); /* Secondary text */
+  --ivory-ghost:   rgba(245,240,232,.08); /* Dividers, subtle bg */
+
+  /* Semantic */
+  --jade:          #00C87A;   /* Success / positive metrics */
+  --jade-gl:       rgba(0,200,122,.10);
+  --sky:           #3D8EFF;   /* Info / secondary metric */
+  --vermilion:     #FF4840;   /* Error / warning */
+
+  /* Borders */
+  --border:        rgba(245,240,232,.07); /* Default border */
+  --border-gold:   rgba(232,160,32,.25);  /* Accent border */
+
+  /* ── TYPOGRAPHY ── */
+  --f-display: 'Cormorant Garamond', Georgia, serif;
+  --f-body:    'Cabinet Grotesk', system-ui, sans-serif;
+
+  /* Type scale */
+  --text-xs:   0.68rem;   /* 10.9px — labels, tags */
+  --text-sm:   0.80rem;   /* 12.8px — captions */
+  --text-base: 0.875rem;  /* 14px   — body small */
+  --text-md:   0.975rem;  /* 15.6px — body */
+  --text-lg:   1.05rem;   /* 16.8px — body large */
+  --text-xl:   1.25rem;   /* 20px   — subheads */
+  --text-2xl:  1.5rem;    /* 24px   — card titles */
+  --text-3xl:  2rem;      /* 32px   — section heads */
+  --text-4xl:  2.8rem;    /* 44.8px — display */
+  --text-5xl:  3.8rem;    /* 60.8px — hero */
+
+  /* ── SPACING ── */
+  --space-1:  0.25rem;   /*  4px */
+  --space-2:  0.50rem;   /*  8px */
+  --space-3:  0.75rem;   /* 12px */
+  --space-4:  1.00rem;   /* 16px */
+  --space-5:  1.25rem;   /* 20px */
+  --space-6:  1.50rem;   /* 24px */
+  --space-8:  2.00rem;   /* 32px */
+  --space-10: 2.50rem;   /* 40px */
+  --space-12: 3.00rem;   /* 48px */
+  --space-16: 4.00rem;   /* 64px */
+  --space-20: 5.00rem;   /* 80px */
+  --space-24: 6.00rem;   /* 96px */
+
+  /* ── BORDER RADIUS ── */
+  --r:   16px;   /* Cards, panels */
+  --r-s: 10px;   /* Inputs, small cards */
+  --r-x:  6px;   /* Badges, pills */
+
+  /* ── SHADOWS ── */
+  --shadow-sm:  0 2px 8px rgba(0,0,0,.3);
+  --shadow-md:  0 4px 20px rgba(0,0,0,.4);
+  --shadow-gold: 0 8px 36px rgba(232,160,32,.45);
+
+  /* ── TRANSITIONS ── */
+  --ease:   cubic-bezier(.4,0,.2,1);
+  --spring: cubic-bezier(.34,1.56,.64,1);
+  --dur-fast:   150ms;
+  --dur-base:   250ms;
+  --dur-slow:   400ms;
+  --dur-reveal: 750ms;
+
+  /* ── Z-INDEX SCALE ── */
+  --z-base:    1;
+  --z-raised:  10;
+  --z-nav:     500;
+  --z-overlay: 900;
+  --z-cursor:  9999;
+}
